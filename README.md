@@ -1,4 +1,4 @@
-# A virtual screening platform by LK Innovations 
+# A virtual screening platform by LKDH Innovations 
 
 A virtual screening platform for small molecule discovery mentioned in the manuscript 
 
